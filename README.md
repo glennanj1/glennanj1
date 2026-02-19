@@ -4,9 +4,6 @@ Thanks for stopping by! Here you will find various projects I have worked on ove
 
 # Github Stats
 
-![Anurag's GitHub stats](https://github-readme-stats.vercel.app/api?username=glennanj1&show_icons=true&theme=radical)
-
-
 👯‍♀️ I'm looking to collaborate on a SaaS
 
 💬 Ask me about Software, Hardware, Networking, Security or Container Orchestration
